@@ -1,5 +1,5 @@
-# [Introducción](Acceso)
+#[Introducción](https://github.com/FJSS/avengers-curso/wiki)
 
-## [Camino](Pasos)
+## [Camino](https://github.com/FJSS/avengers-curso/wiki/Acciones#acciones)
 
-### [Contacto](Contacto)
+### [Contacto](https://github.com/FJSS/avengers-curso/wiki/Contacto#contacto)
